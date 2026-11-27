@@ -1,6 +1,8 @@
 # PNG Squeeze
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![Rank](https://make.fun/badge/png-squeeze-01-run-20261127/TonyWanders/png-squeeze-01-run-20261127/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![Reward](https://make.fun/badge/png-squeeze-01-run-20261127/TonyWanders/png-squeeze-01-run-20261127/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
 
 A strong lossless PNG encoder for the make.fun bounty "Squeeze screenshots into
 the smallest PNG, 27 November 2026".
